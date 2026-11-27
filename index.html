@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Evento de dezembro – layouts 3D</title>
+<style>
+:root{--bg:#f3f4f7;--card:#fff;--ink:#1d2340;--muted:#5d6478;--line:#dfe2ea;--navy:#26307a;--orange:#ef7a3c;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#151826;--card:#1f2334;--ink:#eef0f6;--muted:#a6acc0;--line:#33394f;--navy:#9aa6ff;--orange:#f08a52;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+main{width:min(720px,100%)}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);margin:0 0 .3rem;letter-spacing:-.02em}
+h1 span{color:var(--orange)}
+p{color:var(--muted);margin:0 0 1.6rem;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+a.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;border-left:6px solid var(--navy);transition:transform .15s}
+a.card:nth-child(2){border-left-color:var(--orange)}
+a.card:hover{transform:translateY(-2px)}
+a.card:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.card h2{margin:0 0 .3rem;font-size:1.25rem}
+.card small{color:var(--muted);line-height:1.45;display:block}
+.go{margin-top:14px;font-weight:600;color:var(--navy)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Evento de dezembro <span>– layouts 3D</span></h1>
+  <p>Escolha o escritório. No 3D, arraste para girar, role ou pince para aproximar e use os botões embaixo para trocar o ponto de vista.</p>
+  <div class="grid">
+    <a class="card" href="sp.html"><h2>São Paulo</h2><small>48 pessoas, buffet na 2ª baia, drop perto da janela, pano branco ao lado do palco e decoração.</small><div class="go">Abrir 3D →</div></a>
+    <a class="card" href="jp.html"><h2>JP</h2><small>98 pessoas voltadas para a tela da arena, buffet com duas mesas de 3,8 m, drop na entrada, pano branco com fotógrafo e decoração.</small><div class="go">Abrir 3D →</div></a>
+  </div>
+</main>
+</body>
+</html>
